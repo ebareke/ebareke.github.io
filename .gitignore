@@ -1,0 +1,21 @@
+# macOS AppleDouble sidecar files (created on non-APFS/exFAT volumes)
+._*
+.DS_Store
+.AppleDouble
+.Spotlight-V100
+.Trashes
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local tooling
+node_modules/
+.cache/
+
+# Local preview tooling
+.claude/
+
+# Superstack local state
+.superstack/
